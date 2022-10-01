@@ -1,3 +1,3 @@
-## BIT ENIGNE
+## Bit Engine Wiki.
 
-### I'm too lazy to put some shit so go to "ABOUT" to find the shit you dumbass
+### Welcome To The Friday Night Funkin' Bit Engine Wiki On The GitHub.
