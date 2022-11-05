@@ -6,5 +6,5 @@ example here:
 
 ***
 
-["ModChart Name",   "ModChart Discription",   "File Name:ModChart FileName.lua"]
+`["ModChart Name",   "ModChart Discription",   "File Name:ModChart FileName.lua"]`
 
